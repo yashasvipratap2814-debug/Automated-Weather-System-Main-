@@ -1,4 +1,3 @@
-# Automated-Weather-System-Main-
 # Automated Weather System & Environmental Data Logger
 
 A complete, standalone **Automated Weather System** built around the **Arduino Uno**. This system continuously monitors key environmental parameters—temperature, relative humidity, barometric pressure, and ambient light intensity—displays real-time telemetry on a local **0.96" OLED screen**, applies accurate timestamps using a **DS3231 Real-Time Clock (RTC)**, and logs structured datasets onto a **MicroSD card** for long-term offline analysis.
